@@ -15,7 +15,7 @@ import javafx.stage.Stage;
 
 import java.util.List;
 import java.util.Optional;
-
+// проверка работы
 public class TaskManagerApp extends Application {
 
     private TaskService taskService;
